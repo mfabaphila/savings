@@ -37,7 +37,7 @@ body{
 .main{
   display: flex;
   flex-direction: column;
-x;
+
   width: 100%; max-width: 400px;
 }
 
@@ -57,4 +57,10 @@ x;
       width:250px;
     height: 30px;
     border-radius: 10px;
+    font-size: large;
+    font-weight: bold;
+    color: salmon;
+}
+button:hover{
+  background-color: lightslategrey;
 }

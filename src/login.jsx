@@ -1,12 +1,24 @@
 import { useState } from "react";
 import "./login.css"
 
-export default function Login({isLoggedIn}){
+export default function Login({setIsLoggedIn}){
     const[username, setUsername] = useState("")
     const[password, setPassword] = useState("")
+    const [loginError, setLoginError] =useState("")
+
+    const loginUser =(e)=>{
+e.preventDefault()
+setLoginError("")
+if(username==="phila" && password==="1234"){
+    setIsLoggedIn(true)
+}
+else{
+    setLoginError("Wrong Credentials, Please try again")
+}
+    }
     return(
         <>
-        <form>
+        <form onSubmit={loginUser}>
 <div className="login-page">
     <div className="hero-img">
         <img src="/happy.png"alt="hero-image"></img>
@@ -14,6 +26,8 @@ export default function Login({isLoggedIn}){
     <div className="main">
         <h3>Welcome Back</h3>
         <h3>Login to your account</h3>
+
+       
         <label htmlFor="username-input">Username</label>
         <input
         type="text"
@@ -36,6 +50,7 @@ export default function Login({isLoggedIn}){
 />
 
 <button id="loginBtn">Login</button>
+ <p style={{color:"red"}}>{loginError}</p>
     </div>
 </div>
 
