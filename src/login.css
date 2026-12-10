@@ -1,0 +1,60 @@
+
+*{
+  box-sizing: border-box;
+ 
+}
+
+body{
+   background-color: #f1efec;
+}
+.login-page {
+  display: flex;
+  gap: 30px;
+  box-sizing: border-box;
+  max-width: 90%;
+  width: 600px;
+  margin: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.04);
+  background-color: #f5f7f7;
+  margin-top: 130px;
+ 
+}
+
+@media (max-width: 650px) {
+  .login-page {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+  
+
+.hero-img img{
+    width: 300px;
+    height: 500px;
+    max-width: 100%; height: auto
+}
+
+.main{
+  display: flex;
+  flex-direction: column;
+x;
+  width: 100%; max-width: 400px;
+}
+
+.main input{
+    width:250px;
+    height: 30px;
+    margin-bottom: 15px;
+}
+
+.main label{
+  font-size: large;
+  color: salmon;
+  font-weight: bolder;
+}
+
+#loginBtn{
+      width:250px;
+    height: 30px;
+    border-radius: 10px;
+}
